@@ -1,18 +1,18 @@
 <!-- Banner Gelombang Animasi -->
 <p align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Viktorianus%20Rantona&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
 </p>
 
 <!-- Animasi Teks Mengetik -->
 <p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Aspiring+Blue+Team+Analyst;Cybersecurity+%26+Network+Lab;Learning+Go+%26+Defensive+Tooling" alt="Typing SVG" />
 </p>
 
 <!-- Badge Status & Profile Views -->
 <p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  <img src="https://shields.io" alt="Blue Team" />
-  <img src="https://shields.io" alt="MuaraAI" />
+  <img src="https://komarev.com/ghpvc/?username=RantProject&color=1f6feb&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Focus-Blue%20Team-0d1117?style=flat-square&logo=shield&logoColor=58A6FF" alt="Blue Team" />
+  <img src="https://img.shields.io/badge/Community-MuaraAI-1f6feb?style=flat-square" alt="MuaraAI" />
 </p>
 
 ---
