@@ -12,7 +12,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RantProject&color=1f6feb&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Focus-Blue%20Team-0d1117?style=flat-square&logo=shield&logoColor=58A6FF" alt="Blue Team" />
-  <img src="https://img.shields.io/badge/Community-MuaraAI-1f6feb?style=flat-square" alt="MuaraAI" />
 </p>
 
 ---
@@ -28,5 +27,4 @@ learning:
   - Network Security & Packet Analysis
   - Linux System Hardening & Log Monitoring
   - Python & PowerShell Security Automation
-community: MuaraAI Open-Source Community
 motto: "Defense is not just blocking attacks, it's understanding how systems work."
